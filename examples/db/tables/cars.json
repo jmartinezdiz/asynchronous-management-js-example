@@ -1,0 +1,993 @@
+[
+  {
+    "id": 1,
+    "ownerId": 1,
+    "plateNumber": "1234 ABC",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "price": 18667
+  },
+  {
+    "id": 2,
+    "ownerId": 2,
+    "plateNumber": "5678 DEF",
+    "brand": "Volkswagen",
+    "model": "Golf",
+    "price": 31516
+  },
+  {
+    "id": 3,
+    "ownerId": 3,
+    "plateNumber": "9012 GHI",
+    "brand": "Seat",
+    "model": "Ibiza",
+    "price": 18767
+  },
+  {
+    "id": 4,
+    "ownerId": 4,
+    "plateNumber": "3456 JKL",
+    "brand": "Renault",
+    "model": "Clio",
+    "price": 14689
+  },
+  {
+    "id": 5,
+    "ownerId": 5,
+    "plateNumber": "7890 MNO",
+    "brand": "Ford",
+    "model": "Fiesta",
+    "price": 18416
+  },
+  {
+    "id": 6,
+    "ownerId": 6,
+    "plateNumber": "2345 PQR",
+    "brand": "Opel",
+    "model": "Corsa",
+    "price": 15513
+  },
+  {
+    "id": 7,
+    "ownerId": 7,
+    "plateNumber": "6789 STU",
+    "brand": "Peugeot",
+    "model": "208",
+    "price": 28787
+  },
+  {
+    "id": 8,
+    "ownerId": 8,
+    "plateNumber": "0123 VWX",
+    "brand": "Nissan",
+    "model": "Qashqai",
+    "price": 18592
+  },
+  {
+    "id": 9,
+    "ownerId": 9,
+    "plateNumber": "4567 YZA",
+    "brand": "BMW",
+    "model": "Serie 3",
+    "price": 33140
+  },
+  {
+    "id": 10,
+    "ownerId": 10,
+    "plateNumber": "8901 BCD",
+    "brand": "Mercedes-Benz",
+    "model": "Clase A",
+    "price": 46990
+  },
+  {
+    "id": 11,
+    "ownerId": 11,
+    "plateNumber": "2468 EFG",
+    "brand": "Audi",
+    "model": "A4",
+    "price": 40719
+  },
+  {
+    "id": 12,
+    "ownerId": 12,
+    "plateNumber": "1357 HIJ",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "price": 17754
+  },
+  {
+    "id": 13,
+    "ownerId": 13,
+    "plateNumber": "9753 KLM",
+    "brand": "Kia",
+    "model": "Sportage",
+    "price": 22957
+  },
+  {
+    "id": 14,
+    "ownerId": 14,
+    "plateNumber": "8642 NOP",
+    "brand": "Mazda",
+    "model": "CX-5",
+    "price": 27521
+  },
+  {
+    "id": 15,
+    "ownerId": 15,
+    "plateNumber": "7531 QRS",
+    "brand": "Honda",
+    "model": "Civic",
+    "price": 18491
+  },
+  {
+    "id": 16,
+    "ownerId": 16,
+    "plateNumber": "6420 TUV",
+    "brand": "Seat",
+    "model": "León",
+    "price": 15755
+  },
+  {
+    "id": 17,
+    "ownerId": 17,
+    "plateNumber": "5319 WXY",
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "price": 26844
+  },
+  {
+    "id": 18,
+    "ownerId": 18,
+    "plateNumber": "4208 ZAB",
+    "brand": "Toyota",
+    "model": "Yaris",
+    "price": 28834
+  },
+  {
+    "id": 19,
+    "ownerId": 19,
+    "plateNumber": "3197 CDE",
+    "brand": "Renault",
+    "model": "Mégane",
+    "price": 23782
+  },
+  {
+    "id": 20,
+    "ownerId": 20,
+    "plateNumber": "2086 FGH",
+    "brand": "Ford",
+    "model": "Focus",
+    "price": 25624
+  },
+  {
+    "id": 21,
+    "ownerId": 21,
+    "plateNumber": "1975 IJK",
+    "brand": "Peugeot",
+    "model": "308",
+    "price": 32686
+  },
+  {
+    "id": 22,
+    "ownerId": 22,
+    "plateNumber": "9864 LMN",
+    "brand": "Citroën",
+    "model": "C3",
+    "price": 21865
+  },
+  {
+    "id": 23,
+    "ownerId": 23,
+    "plateNumber": "8753 OPQ",
+    "brand": "Dacia",
+    "model": "Sandero",
+    "price": 11723
+  },
+  {
+    "id": 24,
+    "ownerId": 24,
+    "plateNumber": "7642 RST",
+    "brand": "Skoda",
+    "model": "Octavia",
+    "price": 27683
+  },
+  {
+    "id": 25,
+    "ownerId": 25,
+    "plateNumber": "6531 UVW",
+    "brand": "Fiat",
+    "model": "500",
+    "price": 12965
+  },
+  {
+    "id": 26,
+    "ownerId": 26,
+    "plateNumber": "5420 XYZ",
+    "brand": "Volvo",
+    "model": "XC40",
+    "price": 29830
+  },
+  {
+    "id": 27,
+    "ownerId": 27,
+    "plateNumber": "4319 ABC",
+    "brand": "Alfa Romeo",
+    "model": "Giulia",
+    "price": 40349
+  },
+  {
+    "id": 28,
+    "ownerId": 28,
+    "plateNumber": "3208 DEF",
+    "brand": "Jeep",
+    "model": "Compass",
+    "price": 35545
+  },
+  {
+    "id": 29,
+    "ownerId": 29,
+    "plateNumber": "2197 GHI",
+    "brand": "Land Rover",
+    "model": "Discovery Sport",
+    "price": 68440
+  },
+  {
+    "id": 30,
+    "ownerId": 30,
+    "plateNumber": "1086 JKL",
+    "brand": "Porsche",
+    "model": "Cayenne",
+    "price": 102745
+  },
+  {
+    "id": 31,
+    "ownerId": 31,
+    "plateNumber": "9975 MNO",
+    "brand": "Lexus",
+    "model": "NX",
+    "price": 35190
+  },
+  {
+    "id": 32,
+    "ownerId": 32,
+    "plateNumber": "8864 PQR",
+    "brand": "Mini",
+    "model": "Cooper",
+    "price": 32645
+  },
+  {
+    "id": 33,
+    "ownerId": 33,
+    "plateNumber": "7753 STU",
+    "brand": "Suzuki",
+    "model": "Vitara",
+    "price": 22432
+  },
+  {
+    "id": 34,
+    "ownerId": 34,
+    "plateNumber": "6642 VWX",
+    "brand": "Mitsubishi",
+    "model": "ASX",
+    "price": 33146
+  },
+  {
+    "id": 35,
+    "ownerId": 35,
+    "plateNumber": "5531 YZA",
+    "brand": "Subaru",
+    "model": "Forester",
+    "price": 33139
+  },
+  {
+    "id": 36,
+    "ownerId": 36,
+    "plateNumber": "4420 BCD",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "price": 70819
+  },
+  {
+    "id": 37,
+    "ownerId": 37,
+    "plateNumber": "3319 EFG",
+    "brand": "Volkswagen",
+    "model": "Tiguan",
+    "price": 29206
+  },
+  {
+    "id": 38,
+    "ownerId": 38,
+    "plateNumber": "2208 HIJ",
+    "brand": "Seat",
+    "model": "Ateca",
+    "price": 15427
+  },
+  {
+    "id": 39,
+    "ownerId": 39,
+    "plateNumber": "1197 KLM",
+    "brand": "Toyota",
+    "model": "RAV4",
+    "price": 15986
+  },
+  {
+    "id": 40,
+    "ownerId": 40,
+    "plateNumber": "0086 NOP",
+    "brand": "Nissan",
+    "model": "Juke",
+    "price": 17625
+  },
+  {
+    "id": 41,
+    "ownerId": 41,
+    "plateNumber": "9876 QRS",
+    "brand": "BMW",
+    "model": "X1",
+    "price": 47189
+  },
+  {
+    "id": 42,
+    "ownerId": 42,
+    "plateNumber": "8765 TUV",
+    "brand": "Mercedes-Benz",
+    "model": "GLA",
+    "price": 48266
+  },
+  {
+    "id": 43,
+    "ownerId": 43,
+    "plateNumber": "7654 WXY",
+    "brand": "Audi",
+    "model": "Q3",
+    "price": 35228
+  },
+  {
+    "id": 44,
+    "ownerId": 44,
+    "plateNumber": "6543 ZAB",
+    "brand": "Hyundai",
+    "model": "i30",
+    "price": 26154
+  },
+  {
+    "id": 45,
+    "ownerId": 45,
+    "plateNumber": "5432 CDE",
+    "brand": "Kia",
+    "model": "Ceed",
+    "price": 15260
+  },
+  {
+    "id": 46,
+    "ownerId": 46,
+    "plateNumber": "4321 FGH",
+    "brand": "Mazda",
+    "model": "3",
+    "price": 35638
+  },
+  {
+    "id": 47,
+    "ownerId": 47,
+    "plateNumber": "3210 IJK",
+    "brand": "Honda",
+    "model": "HR-V",
+    "price": 31747
+  },
+  {
+    "id": 48,
+    "ownerId": 48,
+    "plateNumber": "2109 LMN",
+    "brand": "Ford",
+    "model": "Kuga",
+    "price": 15496
+  },
+  {
+    "id": 49,
+    "ownerId": 49,
+    "plateNumber": "1098 OPQ",
+    "brand": "Peugeot",
+    "model": "3008",
+    "price": 20700
+  },
+  {
+    "id": 50,
+    "ownerId": 50,
+    "plateNumber": "0987 RST",
+    "brand": "Renault",
+    "model": "Captur",
+    "price": 18267
+  },
+  {
+    "id": 51,
+    "ownerId": 51,
+    "plateNumber": "9988 UVW",
+    "brand": "Opel",
+    "model": "Crossland",
+    "price": 21916
+  },
+  {
+    "id": 52,
+    "ownerId": 52,
+    "plateNumber": "8877 XYZ",
+    "brand": "Citroën",
+    "model": "C4",
+    "price": 20219
+  },
+  {
+    "id": 53,
+    "ownerId": 53,
+    "plateNumber": "7766 ABC",
+    "brand": "Skoda",
+    "model": "Kamiq",
+    "price": 26469
+  },
+  {
+    "id": 54,
+    "ownerId": 54,
+    "plateNumber": "6655 DEF",
+    "brand": "Dacia",
+    "model": "Duster",
+    "price": 21908
+  },
+  {
+    "id": 55,
+    "ownerId": 55,
+    "plateNumber": "5544 GHI",
+    "brand": "Fiat",
+    "model": "Tipo",
+    "price": 22596
+  },
+  {
+    "id": 56,
+    "ownerId": 56,
+    "plateNumber": "4433 JKL",
+    "brand": "Volvo",
+    "model": "V60",
+    "price": 37981
+  },
+  {
+    "id": 57,
+    "ownerId": 57,
+    "plateNumber": "3322 MNO",
+    "brand": "Seat",
+    "model": "Arona",
+    "price": 25241
+  },
+  {
+    "id": 58,
+    "ownerId": 58,
+    "plateNumber": "2211 PQR",
+    "brand": "Volkswagen",
+    "model": "T-Roc",
+    "price": 18016
+  },
+  {
+    "id": 59,
+    "ownerId": 59,
+    "plateNumber": "1100 STU",
+    "brand": "Toyota",
+    "model": "C-HR",
+    "price": 26575
+  },
+  {
+    "id": 60,
+    "ownerId": 60,
+    "plateNumber": "9999 VWX",
+    "brand": "Nissan",
+    "model": "Leaf",
+    "price": 33810
+  },
+  {
+    "id": 61,
+    "ownerId": 61,
+    "plateNumber": "8888 YZA",
+    "brand": "BMW",
+    "model": "Serie 1",
+    "price": 63559
+  },
+  {
+    "id": 62,
+    "ownerId": 62,
+    "plateNumber": "7777 BCD",
+    "brand": "Mercedes-Benz",
+    "model": "Clase C",
+    "price": 36642
+  },
+  {
+    "id": 63,
+    "ownerId": 63,
+    "plateNumber": "6666 EFG",
+    "brand": "Audi",
+    "model": "A3",
+    "price": 49669
+  },
+  {
+    "id": 64,
+    "ownerId": 64,
+    "plateNumber": "5555 HIJ",
+    "brand": "Hyundai",
+    "model": "Kona",
+    "price": 17342
+  },
+  {
+    "id": 65,
+    "ownerId": 65,
+    "plateNumber": "4444 KLM",
+    "brand": "Kia",
+    "model": "Niro",
+    "price": 17248
+  },
+  {
+    "id": 66,
+    "ownerId": 66,
+    "plateNumber": "3333 NOP",
+    "brand": "Mazda",
+    "model": "CX-30",
+    "price": 20496
+  },
+  {
+    "id": 67,
+    "ownerId": 67,
+    "plateNumber": "2222 QRS",
+    "brand": "Honda",
+    "model": "Jazz",
+    "price": 18352
+  },
+  {
+    "id": 68,
+    "ownerId": 68,
+    "plateNumber": "1111 TUV",
+    "brand": "Ford",
+    "model": "Puma",
+    "price": 29675
+  },
+  {
+    "id": 69,
+    "ownerId": 69,
+    "plateNumber": "0000 WXY",
+    "brand": "Peugeot",
+    "model": "2008",
+    "price": 31129
+  },
+  {
+    "id": 70,
+    "ownerId": 70,
+    "plateNumber": "1212 ZAB",
+    "brand": "Renault",
+    "model": "Zoe",
+    "price": 14347
+  },
+  {
+    "id": 71,
+    "ownerId": 71,
+    "plateNumber": "3434 CDE",
+    "brand": "Opel",
+    "model": "Mokka",
+    "price": 22021
+  },
+  {
+    "id": 72,
+    "ownerId": 72,
+    "plateNumber": "5656 FGH",
+    "brand": "Citroën",
+    "model": "C5 Aircross",
+    "price": 16209
+  },
+  {
+    "id": 73,
+    "ownerId": 73,
+    "plateNumber": "7878 IJK",
+    "brand": "Scala",
+    "price": 22615
+  },
+  {
+    "id": 74,
+    "ownerId": 74,
+    "plateNumber": "9090 LMN",
+    "brand": "Dacia",
+    "model": "Logan",
+    "price": 12043
+  },
+  {
+    "id": 75,
+    "ownerId": 75,
+    "plateNumber": "1313 OPQ",
+    "brand": "Fiat",
+    "model": "Panda",
+    "price": 18888
+  },
+  {
+    "id": 76,
+    "ownerId": 76,
+    "plateNumber": "3535 RST",
+    "brand": "Volvo",
+    "model": "S60",
+    "price": 49999
+  },
+  {
+    "id": 77,
+    "ownerId": 77,
+    "plateNumber": "5757 UVW",
+    "brand": "Seat",
+    "model": "Tarraco",
+    "price": 20068
+  },
+  {
+    "id": 78,
+    "ownerId": 78,
+    "plateNumber": "7979 XYZ",
+    "brand": "Volkswagen",
+    "model": "Arteon",
+    "price": 21458
+  },
+  {
+    "id": 79,
+    "ownerId": 79,
+    "plateNumber": "9191 ABC",
+    "brand": "Toyota",
+    "model": "Camry",
+    "price": 24644
+  },
+  {
+    "id": 80,
+    "ownerId": 80,
+    "plateNumber": "1414 DEF",
+    "brand": "Nissan",
+    "model": "Micra",
+    "price": 35419
+  },
+  {
+    "id": 81,
+    "ownerId": 81,
+    "plateNumber": "3636 GHI",
+    "brand": "BMW",
+    "model": "X3",
+    "price": 51697
+  },
+  {
+    "id": 82,
+    "ownerId": 82,
+    "plateNumber": "5858 JKL",
+    "brand": "Mercedes-Benz",
+    "model": "GLB",
+    "price": 53425
+  },
+  {
+    "id": 83,
+    "ownerId": 83,
+    "plateNumber": "8080 MNO",
+    "brand": "Audi",
+    "model": "Q5",
+    "price": 55163
+  },
+  {
+    "id": 84,
+    "ownerId": 84,
+    "plateNumber": "1515 PQR",
+    "brand": "Hyundai",
+    "model": "i20",
+    "price": 21759
+  },
+  {
+    "id": 85,
+    "ownerId": 85,
+    "plateNumber": "3737 STU",
+    "brand": "Kia",
+    "model": "Rio",
+    "price": 25745
+  },
+  {
+    "id": 86,
+    "ownerId": 86,
+    "plateNumber": "5959 VWX",
+    "brand": "Mazda",
+    "model": "6",
+    "price": 25201
+  },
+  {
+    "id": 87,
+    "ownerId": 87,
+    "plateNumber": "8181 YZA",
+    "brand": "Honda",
+    "model": "Accord",
+    "price": 34282
+  },
+  {
+    "id": 88,
+    "ownerId": 88,
+    "plateNumber": "1616 BCD",
+    "brand": "Ford",
+    "model": "Mondeo",
+    "price": 23527
+  },
+  {
+    "id": 89,
+    "ownerId": 89,
+    "plateNumber": "3838 EFG",
+    "brand": "Peugeot",
+    "model": "508",
+    "price": 32186
+  },
+  {
+    "id": 90,
+    "ownerId": 90,
+    "plateNumber": "6060 HIJ",
+    "brand": "Renault",
+    "model": "Talisman",
+    "price": 29128
+  },
+  {
+    "id": 91,
+    "ownerId": 91,
+    "plateNumber": "8282 KLM",
+    "brand": "Opel",
+    "model": "Insignia",
+    "price": 20755
+  },
+  {
+    "id": 92,
+    "ownerId": 92,
+    "plateNumber": "1717 NOP",
+    "brand": "Citroën",
+    "model": "C3 Aircross",
+    "price": 22627
+  },
+  {
+    "id": 93,
+    "ownerId": 93,
+    "plateNumber": "3939 QRS",
+    "brand": "Skoda",
+    "model": "Superb",
+    "price": 19837
+  },
+  {
+    "id": 94,
+    "ownerId": 94,
+    "plateNumber": "6161 TUV",
+    "brand": "Dacia",
+    "model": "Lodgy",
+    "price": 17874
+  },
+  {
+    "id": 95,
+    "ownerId": 95,
+    "plateNumber": "8383 WXY",
+    "brand": "Fiat",
+    "model": "500X",
+    "price": 21348
+  },
+  {
+    "id": 96,
+    "ownerId": 96,
+    "plateNumber": "1818 ZAB",
+    "brand": "Volvo",
+    "model": "XC60",
+    "price": 47049
+  },
+  {
+    "id": 97,
+    "ownerId": 97,
+    "plateNumber": "4040 CDE",
+    "brand": "Seat",
+    "model": "Alhambra",
+    "price": 29373
+  },
+  {
+    "id": 98,
+    "ownerId": 98,
+    "plateNumber": "6262 FGH",
+    "brand": "Volkswagen",
+    "model": "Touran",
+    "price": 20038
+  },
+  {
+    "id": 99,
+    "ownerId": 99,
+    "plateNumber": "8484 IJK",
+    "brand": "Toyota",
+    "model": "Prius",
+    "price": 24214
+  },
+  {
+    "id": 100,
+    "ownerId": 83,
+    "plateNumber": "3485 JMD",
+    "brand": "Opel",
+    "model": "Grandland",
+    "price": 31535
+  },
+  {
+    "id": 101,
+    "ownerId": 72,
+    "plateNumber": "9244 CHL",
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "price": 23823
+  },
+  {
+    "id": 102,
+    "ownerId": 76,
+    "plateNumber": "2450 WAF",
+    "brand": "Audi",
+    "model": "A6",
+    "price": 56395
+  },
+  {
+    "id": 103,
+    "ownerId": 41,
+    "plateNumber": "8747 PPG",
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "price": 32122
+  },
+  {
+    "id": 104,
+    "ownerId": 13,
+    "plateNumber": "7177 DBE",
+    "brand": "Peugeot",
+    "model": "5008",
+    "price": 24816
+  },
+  {
+    "id": 105,
+    "ownerId": 9,
+    "plateNumber": "7212 JQW",
+    "brand": "Opel",
+    "model": "Grandland",
+    "price": 19664
+  },
+  {
+    "id": 106,
+    "ownerId": 26,
+    "plateNumber": "7166 EMN",
+    "brand": "Mazda",
+    "model": "MX-5",
+    "price": 22410
+  },
+  {
+    "id": 107,
+    "ownerId": 87,
+    "plateNumber": "2577 RTL",
+    "brand": "Mazda",
+    "model": "MX-5",
+    "price": 28919
+  },
+  {
+    "id": 108,
+    "ownerId": 21,
+    "plateNumber": "8089 IAG",
+    "brand": "Audi",
+    "model": "Q7",
+    "price": 34024
+  },
+  {
+    "id": 109,
+    "ownerId": 45,
+    "plateNumber": "5760 MZB",
+    "brand": "Kia",
+    "model": "Picanto",
+    "price": 16651
+  },
+  {
+    "id": 110,
+    "ownerId": 67,
+    "plateNumber": "3439 EZA",
+    "brand": "Honda",
+    "model": "CR-V",
+    "price": 30938
+  },
+  {
+    "id": 111,
+    "ownerId": 25,
+    "plateNumber": "7592 ZER",
+    "brand": "Ford",
+    "model": "Mustang",
+    "price": 18342
+  },
+  {
+    "id": 112,
+    "ownerId": 31,
+    "plateNumber": "3289 QLD",
+    "brand": "Renault",
+    "model": "Scenic",
+    "price": 14479
+  },
+  {
+    "id": 113,
+    "ownerId": 40,
+    "plateNumber": "1423 AZV",
+    "brand": "Hyundai",
+    "model": "Ioniq",
+    "price": 33504
+  },
+  {
+    "id": 114,
+    "ownerId": 77,
+    "plateNumber": "2669 KNA",
+    "brand": "Kia",
+    "model": "Sorento",
+    "price": 29524
+  },
+  {
+    "id": 115,
+    "ownerId": 29,
+    "plateNumber": "2432 AGC",
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "price": 28551
+  },
+  {
+    "id": 116,
+    "ownerId": 63,
+    "plateNumber": "3588 QFW",
+    "brand": "Toyota",
+    "model": "Avensis",
+    "price": 19817
+  },
+  {
+    "id": 117,
+    "ownerId": 91,
+    "plateNumber": "2920 SIO",
+    "brand": "Honda",
+    "model": "CR-V",
+    "price": 32610
+  },
+  {
+    "id": 118,
+    "ownerId": 61,
+    "plateNumber": "3657 OVZ",
+    "brand": "Volkswagen",
+    "model": "T-Cross",
+    "price": 36337
+  },
+  {
+    "id": 119,
+    "ownerId": 11,
+    "plateNumber": "6857 HCU",
+    "brand": "Toyota",
+    "model": "Avensis",
+    "price": 15334
+  },
+  {
+    "id": 120,
+    "ownerId": 47,
+    "plateNumber": "3695 KOE",
+    "brand": "Honda",
+    "model": "CR-V",
+    "price": 34612
+  },
+  {
+    "id": 121,
+    "ownerId": 27,
+    "plateNumber": "3803 ZQW",
+    "brand": "Audi",
+    "model": "Q7",
+    "price": 38165
+  },
+  {
+    "id": 122,
+    "ownerId": 32,
+    "plateNumber": "7991 OSX",
+    "brand": "Renault",
+    "model": "Scenic",
+    "price": 26491
+  },
+  {
+    "id": 123,
+    "ownerId": 49,
+    "plateNumber": "1878 XPB",
+    "brand": "Volkswagen",
+    "model": "T-Cross",
+    "price": 37341
+  },
+  {
+    "id": 124,
+    "ownerId": 31,
+    "plateNumber": "5771 UHM",
+    "brand": "Mercedes-Benz",
+    "model": "GLC",
+    "price": 49415
+  }
+]

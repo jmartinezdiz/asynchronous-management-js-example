@@ -1,0 +1,12 @@
+{
+  "name": "asynchronous-management-js",
+  "version": "1.0.0",
+  "description": "Examples of asynchronous programming in JavaScript: Callbacks, Promises, and Async/Await.",
+  "scripts": {
+    "test": "node --test examples/test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}
